@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>kite kitchen — Authentic Indian Kitchen</title>
+  <link rel="stylesheet" href="style.css">
+  <meta name="description" content="kite kitchen — Authentic Indian cuisine. Biryani, Tandoori, Paneer, Sweets and more." />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <img src="D:\res\kk.png" alt="Kite Kitchen Logo" class="logo">
+        <div>
+          <h1>kite kitchen</h1>
+          <p class="tagline">Authentic Indian Kitchen — Spice, Soul, Story</p>
+        </div>
+      </div>
+
+      <nav class="nav" id="nav">
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">☰</button>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li><button class="cart-btn" id="openCart">Cart (<span id="cartCount">0</span>)</button></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero interactive-hero">
+      <div class="hero-overlay"></div>
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <h2>Flavors of India — Fresh. Bold. Timeless.</h2>
+          <p>Experience traditional recipes, fire-grilled specials, and fragrant biryanis made with love.</p>
+          <div class="hero-cta">
+            <a href="#menu" class="btn primary">View Menu</a>
+            <button id="orderNow" class="btn">Order Now</button>
+          </div>
+        </div>
+      </div>
+      <div class="hero-indicators" id="heroIndicators" aria-hidden="true"></div>
+    </section>
+
+    <section id="about" class="about-section">
+      <div class="container about-inner">
+        <div class="about-text">
+          <h3>About kite kitchen</h3>
+          <p>Rooted in traditional family recipes, kite kitchen brings the regional diversity of India to your plate. From aromatic Hyderabadi Biryani to smoky Tandoori specialties, every dish is crafted with authentic spices and fresh ingredients.</p>
+          <ul>
+            <li>Open daily: 11:00 AM — 11:00 PM</li>
+            <li>Address: 21, east street, Mayiladuthurai.</li>
+            <li>Reservations & events available</li>
+          </ul>
+        </div>
+        <div class="about-image">
+          <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?q=80&w=900&auto=format&fit=crop" alt="Kitchen preparation">
+        </div>
+      </div>
+    </section>
+
+    <section id="gallery" class="gallery-section">
+      <div class="container">
+        <h3 class="section-title">Gallery</h3>
+        <div class="gallery-grid" id="galleryGrid">
+          <!-- Gallery items populated by JS -->
+        </div>
+      </div>
+    </section>
+
+    <section id="menu" class="menu-section">
+      <div class="container">
+        <h3 class="section-title">Our Menu</h3>
+        <div class="filters">
+          <button class="filter-btn active" data-cat="all">All</button>
+          <button class="filter-btn" data-cat="appetizers">Appetizers</button>
+          <button class="filter-btn" data-cat="mains">Mains</button>
+          <button class="filter-btn" data-cat="breads">Breads</button>
+          <button class="filter-btn" data-cat="desserts">Desserts</button>
+          <button class="filter-btn" data-cat="beverages">Beverages</button>
+        </div>
+
+        <div id="menuGrid" class="menu-grid">
+          <!-- Items populated by JS -->
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="about-section">
+      <div class="container about-inner">
+        <div class="about-text">
+          <h3>About kite kitchen</h3>
+          <p>Rooted in traditional family recipes, kite kitchen brings the regional diversity of India to your plate. From aromatic Hyderabadi Biryani to smoky Tandoori specialties, every dish is crafted with authentic spices and fresh ingredients.</p>
+          <ul>
+            <li>Open daily: 11:00 AM — 11:00 PM</li>
+            <li>Address: 21, east street, Mayiladuthurai.</li>
+            <li>Reservations & events available</li>
+          </ul>
+        </div>
+        <div class="about-image">
+          <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?q=80&w=900&auto=format&fit=crop" alt="Kitchen preparation">
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact-section">
+      <div class="container contact-inner">
+        <div>
+          <h3>Contact & Reservations</h3>
+          <p>Phone: +91 9698637847</p>
+          <p>Email: hello@kitekitchen.example</p>
+          <p>Address: 21, east street, Mayiladuthurai.</p>
+        </div>
+        <form id="contactForm" class="contact-form">
+          <label>Name <input type="text" name="name" required></label>
+          <label>Email <input type="email" name="email" required></label>
+          <label>Message <textarea name="message" rows="4" required></textarea></label>
+          <button type="submit" class="btn">Send</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> kite kitchen — All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Cart Modal -->
+  <div id="cartModal" class="cart-modal" aria-hidden="true">
+    <div class="cart-panel">
+      <button class="cart-close" id="closeCart">✕</button>
+      <h4>Your Order</h4>
+      <div id="cartItems" class="cart-items"></div>
+      <div class="cart-footer">
+        <div>Total: <strong id="cartTotal">₹0</strong></div>
+        <div>
+          <button id="checkoutBtn" class="btn primary">Checkout</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
