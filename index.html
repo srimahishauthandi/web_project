@@ -1,153 +1,276 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>kite kitchen — Authentic Indian Kitchen</title>
-  <link rel="stylesheet" href="style.css">
-  <meta name="description" content="kite kitchen — Authentic Indian cuisine. Biryani, Tandoori, Paneer, Sweets and more." />
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kite Kitchens | Premium Culinary Experience</title>
+    <meta name="description" content="Experience the finest flavors at Kite Kitchens. Fresh ingredients, expert chefs, and a cozy atmosphere.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Open Graph / SEO -->
+    <meta property="og:title" content="Kite Kitchens | Premium Culinary Experience">
+    <meta property="og:description" content="Experience the finest flavors at Kite Kitchens. Fresh ingredients, expert chefs, and a cozy atmosphere.">
+    <meta property="og:image:alt" content="Kite Kitchens Interior and Food">
+    <meta name="twitter:title" content="Kite Kitchens | Premium Culinary Experience">
+    <meta name="twitter:description" content="Experience the finest flavors at Kite Kitchens. Fresh ingredients, expert chefs, and a cozy atmosphere.">
+
+    <link rel="stylesheet" href="style.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
 </head>
 <body>
-  <header class="site-header">
-    <div class="container header-inner">
-      <div class="brand">
-        <img src="D:\res\kk.png" alt="Kite Kitchen Logo" class="logo">
-        <div>
-          <h1>kite kitchen</h1>
-          <p class="tagline">Authentic Indian Kitchen — Spice, Soul, Story</p>
-        </div>
-      </div>
+    <header class="header">
+        <nav class="container nav">
+            <div class="brand">
+                <img src="kk.png" alt="Kite Kitchens Logo" class="logo">
+                <div class="brand-text">
+                    <h1>kite kitchens</h1>
+                    <span>Culinary Excellence</span>
+                </div>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#about">About</a></li>
+                <li><button class="btn-primary">Order Now</button></li>
+            </ul>
+            <button class="mobile-menu-toggle" aria-label="Toggle Menu">
+                <i data-lucide="menu"></i>
+            </button>
+        </nav>
+    </header>
 
-      <nav class="nav" id="nav">
-        <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">☰</button>
-        <ul class="nav-links" id="navLinks">
-          <li><a href="#home">Home</a></li>
-          <li><a href="#menu">Menu</a></li>
-          <li><a href="#gallery">Gallery</a></li>
-          <li><a href="#about">About</a></li>
-          <li><a href="#contact">Contact</a></li>
-          <li><button class="cart-btn" id="openCart">Cart (<span id="cartCount">0</span>)</button></li>
-        </ul>
-      </nav>
-    </div>
-  </header>
+    <main>
+        <section id="home" class="hero">
+            <div class="container hero-content">
+                <h2 class="hero-title">Elevate Your <span>Palate</span></h2>
+                <p class="hero-subtitle">Discover a world of flavors crafted with passion and the freshest seasonal ingredients at Kite Kitchens.</p>
+                <div class="hero-cta">
+                    <a href="#menu" class="btn-primary">View Menu</a>
+                    <a href="#about" class="btn-secondary">Our Story</a>
+                </div>
+            </div>
+        </section>
 
-  <main>
-    <section id="home" class="hero interactive-hero">
-      <div class="hero-overlay"></div>
-      <div class="container hero-inner">
-        <div class="hero-text">
-          <h2>Flavors of India — Fresh. Bold. Timeless.</h2>
-          <p>Experience traditional recipes, fire-grilled specials, and fragrant biryanis made with love.</p>
-          <div class="hero-cta">
-            <a href="#menu" class="btn primary">View Menu</a>
-            <button id="orderNow" class="btn">Order Now</button>
-          </div>
-        </div>
-      </div>
-      <div class="hero-indicators" id="heroIndicators" aria-hidden="true"></div>
-    </section>
+        <section id="features" class="features container">
+            <div class="feature-card">
+                <i data-lucide="utensils"></i>
+                <h3>Fresh Ingredients</h3>
+                <p>Sourced daily from local organic farms to ensure the highest quality.</p>
+            </div>
+            <div class="feature-card">
+                <i data-lucide="clock"></i>
+                <h3>Fast Delivery</h3>
+                <p>Your favorite meals delivered hot and fresh to your doorstep.</p>
+            </div>
+            <div class="feature-card">
+                <i data-lucide="award"></i>
+                <h3>Expert Chefs</h3>
+                <p>Our culinary team brings years of international experience to your plate.</p>
+            </div>
+        </section>
+    </main>
 
-    <section id="about" class="about-section">
-      <div class="container about-inner">
-        <div class="about-text">
-          <h3>About kite kitchen</h3>
-          <p>Rooted in traditional family recipes, kite kitchen brings the regional diversity of India to your plate. From aromatic Hyderabadi Biryani to smoky Tandoori specialties, every dish is crafted with authentic spices and fresh ingredients.</p>
-          <ul>
-            <li>Open daily: 11:00 AM — 11:00 PM</li>
-            <li>Address: 21, east street, Mayiladuthurai.</li>
-            <li>Reservations & events available</li>
-          </ul>
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Kite Kitchens. All rights reserved.</p>
         </div>
-        <div class="about-image">
-          <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?q=80&w=900&auto=format&fit=crop" alt="Kitchen preparation">
-        </div>
-      </div>
-    </section>
+    </footer>
 
-    <section id="gallery" class="gallery-section">
-      <div class="container">
-        <h3 class="section-title">Gallery</h3>
-        <div class="gallery-grid" id="galleryGrid">
-          <!-- Gallery items populated by JS -->
-        </div>
-      </div>
-    </section>
+    <script type="module" src="script.js"></script>
 
-    <section id="menu" class="menu-section">
-      <div class="container">
-        <h3 class="section-title">Our Menu</h3>
-        <div class="filters">
-          <button class="filter-btn active" data-cat="all">All</button>
-          <button class="filter-btn" data-cat="appetizers">Appetizers</button>
-          <button class="filter-btn" data-cat="mains">Mains</button>
-          <button class="filter-btn" data-cat="breads">Breads</button>
-          <button class="filter-btn" data-cat="desserts">Desserts</button>
-          <button class="filter-btn" data-cat="beverages">Beverages</button>
-        </div>
+<script id="dualite-canvas-overlay-v1">
 
-        <div id="menuGrid" class="menu-grid">
-          <!-- Items populated by JS -->
-        </div>
-      </div>
-    </section>
+(function() {
+  if (window.__canvasOverlayInit) return;
+  window.__canvasOverlayInit = true;
 
-    <section id="about" class="about-section">
-      <div class="container about-inner">
-        <div class="about-text">
-          <h3>About kite kitchen</h3>
-          <p>Rooted in traditional family recipes, kite kitchen brings the regional diversity of India to your plate. From aromatic Hyderabadi Biryani to smoky Tandoori specialties, every dish is crafted with authentic spices and fresh ingredients.</p>
-          <ul>
-            <li>Open daily: 11:00 AM — 11:00 PM</li>
-            <li>Address: 21, east street, Mayiladuthurai.</li>
-            <li>Reservations & events available</li>
-          </ul>
-        </div>
-        <div class="about-image">
-          <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?q=80&w=900&auto=format&fit=crop" alt="Kitchen preparation">
-        </div>
-      </div>
-    </section>
+  try {
 
-    <section id="contact" class="contact-section">
-      <div class="container contact-inner">
-        <div>
-          <h3>Contact & Reservations</h3>
-          <p>Phone: +91 9698637847</p>
-          <p>Email: hello@kitekitchen.example</p>
-          <p>Address: 21, east street, Mayiladuthurai.</p>
-        </div>
-        <form id="contactForm" class="contact-form">
-          <label>Name <input type="text" name="name" required></label>
-          <label>Email <input type="email" name="email" required></label>
-          <label>Message <textarea name="message" rows="4" required></textarea></label>
-          <button type="submit" class="btn">Send</button>
-        </form>
-      </div>
-    </section>
-  </main>
+  var enabled = false;
+  let hoveredEl = null;
+  let selectedEl = null;
 
-  <footer class="site-footer">
-    <div class="container">
-      <p>© <span id="year"></span> kite kitchen — All rights reserved.</p>
-    </div>
-  </footer>
+  function getSelector(el) {
+    if (el.id) return '#' + el.id;
+    let path = [];
+    while (el && el !== document.body && el !== document.documentElement) {
+      let tag = el.tagName.toLowerCase();
+      let sibling = el;
+      let nth = 1;
+      while (sibling.previousElementSibling) {
+        sibling = sibling.previousElementSibling;
+        if (sibling.tagName === el.tagName) nth++;
+      }
+      path.unshift(nth > 1 ? tag + ':nth-of-type(' + nth + ')' : tag);
+      el = el.parentElement;
+    }
+    return path.join(' > ');
+  }
 
-  <!-- Cart Modal -->
-  <div id="cartModal" class="cart-modal" aria-hidden="true">
-    <div class="cart-panel">
-      <button class="cart-close" id="closeCart">✕</button>
-      <h4>Your Order</h4>
-      <div id="cartItems" class="cart-items"></div>
-      <div class="cart-footer">
-        <div>Total: <strong id="cartTotal">₹0</strong></div>
-        <div>
-          <button id="checkoutBtn" class="btn primary">Checkout</button>
-        </div>
-      </div>
-    </div>
-  </div>
+  function getRect(el) {
+    const r = el.getBoundingClientRect();
+    return { top: r.top, left: r.left, width: r.width, height: r.height };
+  }
 
-  <script src="script.js"></script>
+  function getComputedProps(el) {
+    var cs = window.getComputedStyle(el);
+    return {
+      tagName: el.tagName.toLowerCase(),
+      id: el.id || '',
+      className: (typeof el.className === 'string') ? el.className : '',
+      textContent: (el.childNodes.length === 1 && el.childNodes[0].nodeType === 3) ? (el.textContent || '').slice(0, 80) : '',
+      fontSize: cs.fontSize,
+      fontWeight: cs.fontWeight,
+      fontFamily: cs.fontFamily,
+      color: cs.color,
+      backgroundColor: cs.backgroundColor,
+      opacity: cs.opacity,
+      textAlign: cs.textAlign,
+      padding: cs.padding,
+      margin: cs.margin,
+      borderRadius: cs.borderRadius,
+      borderWidth: cs.borderWidth,
+      borderColor: cs.borderColor,
+      width: cs.width,
+      height: cs.height,
+      display: cs.display,
+    };
+  }
+
+  function parseDataDs(ds) {
+    var parts = ds.split(':');
+    if (parts.length < 3) return null;
+    var col = parseInt(parts[parts.length - 1], 10);
+    var line = parseInt(parts[parts.length - 2], 10);
+    var filePath = parts.slice(0, parts.length - 2).join(':');
+    if (!filePath || isNaN(line)) return null;
+    return { sourceFilePath: filePath, sourceLine: line, sourceColumn: isNaN(col) ? null : col };
+  }
+
+  function getDebugSource(el) {
+    var node = el;
+    while (node && node !== document.documentElement) {
+      if (node.getAttribute) {
+        var ds = node.getAttribute('data-ds');
+        if (ds) {
+          var parsed = parseDataDs(ds);
+          if (parsed) return parsed;
+        }
+      }
+      node = node.parentElement;
+    }
+
+    var workDir = '/home/project/';
+    function strip(f) {
+      if (!f) return '';
+      return f.startsWith(workDir) ? f.slice(workDir.length) : f;
+    }
+
+    try {
+      var vNode = el;
+      while (vNode && vNode !== document.documentElement) {
+        var vc = vNode.__vueParentComponent;
+        if (vc && vc.type && vc.type.__file) {
+          return { sourceFilePath: strip(vc.type.__file), sourceLine: null, sourceColumn: null };
+        }
+        vNode = vNode.parentElement;
+      }
+    } catch (err) {
+      console.warn('[canvas-overlay] Vue fallback error:', err);
+    }
+
+    return null;
+  }
+
+  function clearOverlayState() {
+    hoveredEl = null;
+    selectedEl = null;
+    window.parent.postMessage({ type: 'canvas-hover-clear' }, '*');
+  }
+
+  document.addEventListener('mousemove', function(e) {
+    if (!enabled) return;
+    const el = document.elementFromPoint(e.clientX, e.clientY);
+    if (!el || el === hoveredEl) return;
+    hoveredEl = el;
+    window.parent.postMessage({
+      type: 'canvas-hover',
+      rect: getRect(el),
+      selector: getSelector(el),
+    }, '*');
+  }, true);
+
+  document.addEventListener('click', function(e) {
+    if (!enabled) return;
+    e.preventDefault();
+    e.stopPropagation();
+    const el = document.elementFromPoint(e.clientX, e.clientY);
+    if (!el) return;
+    selectedEl = el;
+    var source = getDebugSource(el);
+    window.parent.postMessage({
+      type: 'canvas-select',
+      rect: getRect(el),
+      selector: getSelector(el),
+      props: getComputedProps(el),
+      source: source,
+    }, '*');
+  }, true);
+
+  var syncSelectRaf = 0;
+  function postSelectedRectIfAny() {
+    if (!selectedEl) return;
+    if (!selectedEl.isConnected) {
+      selectedEl = null;
+      return;
+    }
+    window.parent.postMessage({
+      type: 'canvas-select-rect',
+      rect: getRect(selectedEl),
+    }, '*');
+  }
+  function scheduleSelectedRectSync() {
+    if (!enabled) return;
+    if (!selectedEl) return;
+    if (syncSelectRaf) return;
+    syncSelectRaf = requestAnimationFrame(function() {
+      syncSelectRaf = 0;
+      postSelectedRectIfAny();
+    });
+  }
+  window.addEventListener('scroll', scheduleSelectedRectSync, true);
+  window.addEventListener('resize', scheduleSelectedRectSync);
+
+  document.addEventListener('mouseleave', function() {
+    if (!enabled) return;
+    hoveredEl = null;
+    window.parent.postMessage({ type: 'canvas-hover-clear' }, '*');
+  });
+
+  window.addEventListener('message', function(e) {
+    if (e.source !== window.parent) return;
+    if (!e.data) return;
+    if (e.data.type === 'canvas-enable') {
+      enabled = true;
+    } else if (e.data.type === 'canvas-disable') {
+      enabled = false;
+      clearOverlayState();
+    } else if (e.data.type === 'canvas-deselect') {
+      selectedEl = null;
+    }
+  });
+
+  window.parent.postMessage({ type: 'canvas-overlay-ready' }, '*');
+
+  } catch (err) {
+    window.parent.postMessage({ type: 'canvas-overlay-error', message: String(err) }, '*');
+  }
+})();
+
+</script>
 </body>
 </html>
